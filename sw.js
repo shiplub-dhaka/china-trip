@@ -1,7 +1,7 @@
 // Offline support for the Bashar Family China Trip app.
 // Network first (so plan updates arrive), falling back to the saved copy
 // when there is no signal or the network is slow/blocked.
-const CACHE = 'china-trip-v20';
+const CACHE = 'china-trip-v21';
 const FILES = ['./', './index.html'];
 const TIMEOUT_MS = 4000;
 
